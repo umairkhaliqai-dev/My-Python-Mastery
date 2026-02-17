@@ -1,1 +1,1 @@
-I have automated my learning path  
+I have automated my learning path  by creating a a connection between all my AI tools. 
