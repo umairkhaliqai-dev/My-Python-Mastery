@@ -1,1 +1,1 @@
-I have automated my learning path  by creating a a connection between all my AI tools. 
+I have automated my learning path  by creating a connection between all my AI tools. I have made a web interconnection between NotebookLM, Obsidian, Terminal and Github to track my python course effectiveley.  
